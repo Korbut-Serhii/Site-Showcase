@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>STRING THEORY — A History of the Guitar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="cur"></div>
+  <div id="cur2"></div>
+  <canvas id="waveCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-brand"><span class="brand-dot"></span>STRING THEORY</a>
+    <ul class="nav-links">
+      <li><a href="#origin">Origins</a></li>
+      <li><a href="#timeline">History</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#anatomy">Anatomy</a></li>
+      <li><a href="#legends">Legends</a></li>
+    </ul>
+    <span class="nav-issue">Vol. I · Est. 1779</span>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero">
+    <div class="hero-left">
+      <div class="hero-kicker"><span class="kicker-rule"></span>A Complete History</div>
+      <h1 class="hero-title">
+        THE<br>
+        <em>ART</em> OF<br>
+        <span class="line-amber">SIX<br>STRINGS</span>
+      </h1>
+      <p class="hero-sub">From ancient oud to electric thunderclap — how a wooden box and six steel wires changed the sound of everything.</p>
+      <div class="hero-actions">
+        <a href="#origin" class="btn-fill">Read the Story ↓</a>
+        <a href="#timeline" class="btn-line">Timeline</a>
+      </div>
+    </div>
+    <div class="hero-right" aria-hidden="true">
+      <div class="guitar-wrap">
+        <div class="guitar-glow-ring"></div>
+        <div class="guitar-glow-ring"></div>
+        <!-- Guitar SVG -->
+        <svg class="guitar-svg" viewBox="0 0 300 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Body -->
+          <ellipse cx="150" cy="530" rx="105" ry="95" fill="url(#bodyGrad)" opacity=".95"/>
+          <ellipse cx="150" cy="460" rx="78" ry="72" fill="url(#bodyGrad2)" opacity=".9"/>
+          <rect x="128" y="432" width="44" height="100" fill="url(#waistGrad)" rx="4"/>
+          <!-- Body binding -->
+          <ellipse cx="150" cy="530" rx="105" ry="95" fill="none" stroke="rgba(232,168,50,.35)" stroke-width="2.5"/>
+          <ellipse cx="150" cy="460" rx="78" ry="72" fill="none" stroke="rgba(232,168,50,.35)" stroke-width="2.5"/>
+          <!-- Sound hole -->
+          <circle cx="150" cy="500" r="34" fill="#0a0704"/>
+          <circle cx="150" cy="500" r="34" fill="none" stroke="rgba(232,168,50,.5)" stroke-width="1.5"/>
+          <circle cx="150" cy="500" r="28" fill="none" stroke="rgba(232,168,50,.2)" stroke-width="1"/>
+          <!-- Rosette decoration -->
+          <circle cx="150" cy="500" r="31" fill="none" stroke="rgba(232,168,50,.3)" stroke-width=".5" stroke-dasharray="3 2"/>
+          <!-- Neck -->
+          <rect x="138" y="200" width="24" height="236" fill="url(#neckGrad)" rx="3"/>
+          <!-- Frets -->
+          <line x1="138" y1="234" x2="162" y2="234" stroke="rgba(232,168,50,.55)" stroke-width="1.5"/>
+          <line x1="138" y1="252" x2="162" y2="252" stroke="rgba(232,168,50,.45)" stroke-width="1.2"/>
+          <line x1="138" y1="268" x2="162" y2="268" stroke="rgba(232,168,50,.45)" stroke-width="1.2"/>
+          <line x1="138" y1="283" x2="162" y2="283" stroke="rgba(232,168,50,.45)" stroke-width="1.2"/>
+          <line x1="138" y1="297" x2="162" y2="297" stroke="rgba(232,168,50,.45)" stroke-width="1.2"/>
+          <line x1="138" y1="310" x2="162" y2="310" stroke="rgba(232,168,50,.4)" stroke-width="1"/>
+          <line x1="138" y1="323" x2="162" y2="323" stroke="rgba(232,168,50,.4)" stroke-width="1"/>
+          <line x1="138" y1="335" x2="162" y2="335" stroke="rgba(232,168,50,.4)" stroke-width="1"/>
+          <line x1="138" y1="346" x2="162" y2="346" stroke="rgba(232,168,50,.35)" stroke-width="1"/>
+          <line x1="138" y1="357" x2="162" y2="357" stroke="rgba(232,168,50,.35)" stroke-width="1"/>
+          <line x1="138" y1="367" x2="162" y2="367" stroke="rgba(232,168,50,.3)" stroke-width=".8"/>
+          <line x1="138" y1="377" x2="162" y2="377" stroke="rgba(232,168,50,.3)" stroke-width=".8"/>
+          <line x1="138" y1="386" x2="162" y2="386" stroke="rgba(232,168,50,.25)" stroke-width=".8"/>
+          <!-- Strings -->
+          <line x1="143" y1="200" x2="143" y2="570" stroke="rgba(240,230,211,.25)" stroke-width=".7"/>
+          <line x1="147" y1="200" x2="147" y2="574" stroke="rgba(240,230,211,.3)" stroke-width=".7"/>
+          <line x1="150" y1="200" x2="150" y2="576" stroke="rgba(240,230,211,.35)" stroke-width=".8"/>
+          <line x1="153" y1="200" x2="153" y2="576" stroke="rgba(240,230,211,.3)" stroke-width=".8"/>
+          <line x1="157" y1="200" x2="157" y2="574" stroke="rgba(240,230,211,.25)" stroke-width=".9"/>
+          <line x1="161" y1="200" x2="161" y2="572" stroke="rgba(240,230,211,.2)"  stroke-width="1"/>
+          <!-- Bridge -->
+          <rect x="132" y="556" width="36" height="6" rx="2" fill="rgba(232,168,50,.4)"/>
+          <!-- Headstock -->
+          <path d="M132 140 L132 200 L168 200 L168 140 Q168 105 150 88 Q132 105 132 140Z" fill="url(#headGrad)"/>
+          <path d="M132 140 L132 200 L168 200 L168 140 Q168 105 150 88 Q132 105 132 140Z" fill="none" stroke="rgba(232,168,50,.35)" stroke-width="1.5"/>
+          <!-- Tuning pegs -->
+          <circle cx="136" cy="148" r="6" fill="rgba(232,168,50,.4)" stroke="rgba(232,168,50,.6)" stroke-width="1"/>
+          <circle cx="164" cy="148" r="6" fill="rgba(232,168,50,.4)" stroke="rgba(232,168,50,.6)" stroke-width="1"/>
+          <circle cx="136" cy="164" r="6" fill="rgba(232,168,50,.4)" stroke="rgba(232,168,50,.6)" stroke-width="1"/>
+          <circle cx="164" cy="164" r="6" fill="rgba(232,168,50,.4)" stroke="rgba(232,168,50,.6)" stroke-width="1"/>
+          <circle cx="136" cy="180" r="6" fill="rgba(232,168,50,.4)" stroke="rgba(232,168,50,.6)" stroke-width="1"/>
+          <circle cx="164" cy="180" r="6" fill="rgba(232,168,50,.4)" stroke="rgba(232,168,50,.6)" stroke-width="1"/>
+          <!-- Nut -->
+          <rect x="136" y="197" width="28" height="5" rx="1" fill="rgba(240,230,211,.3)"/>
+          <!-- Body wood grain lines -->
+          <path d="M90 490 Q150 470 210 490" stroke="rgba(255,200,100,.04)" stroke-width="1" fill="none"/>
+          <path d="M88 510 Q150 490 212 510" stroke="rgba(255,200,100,.04)" stroke-width="1" fill="none"/>
+          <path d="M92 530 Q150 510 208 530" stroke="rgba(255,200,100,.04)" stroke-width="1" fill="none"/>
+          <path d="M96 548 Q150 530 204 548" stroke="rgba(255,200,100,.03)" stroke-width="1" fill="none"/>
+          <!-- Neck light edge -->
+          <line x1="138" y1="200" x2="138" y2="432" stroke="rgba(232,168,50,.12)" stroke-width="1"/>
+          <line x1="162" y1="200" x2="162" y2="432" stroke="rgba(0,0,0,.3)" stroke-width="1"/>
+          <!-- Defs -->
+          <defs>
+            <radialGradient id="bodyGrad" cx="38%" cy="32%" r="65%">
+              <stop offset="0%"  stop-color="#7a3e10"/>
+              <stop offset="45%" stop-color="#4a2408"/>
+              <stop offset="100%"stop-color="#1a0d03"/>
+            </radialGradient>
+            <radialGradient id="bodyGrad2" cx="40%" cy="35%" r="65%">
+              <stop offset="0%"  stop-color="#6a3610"/>
+              <stop offset="100%"stop-color="#1c0e04"/>
+            </radialGradient>
+            <linearGradient id="waistGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%"  stop-color="#3a1c08"/>
+              <stop offset="40%" stop-color="#5a2e0e"/>
+              <stop offset="100%"stop-color="#2a1406"/>
+            </linearGradient>
+            <linearGradient id="neckGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%"  stop-color="#2a1608"/>
+              <stop offset="40%" stop-color="#3c2010"/>
+              <stop offset="100%"stop-color="#1a0c04"/>
+            </linearGradient>
+            <linearGradient id="headGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%"  stop-color="#251408"/>
+              <stop offset="50%" stop-color="#3a1e0a"/>
+              <stop offset="100%"stop-color="#1e1006"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-scroll"><div class="scroll-bar"></div>Scroll to read</div>
+  </section>
+
+  <div class="mag-rule"></div>
+
+  <!-- ═══ ORIGIN ═══ -->
+  <section id="origin" class="section-wrap">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Chapter One</div>
+        <h2 class="sec-h2">THE<br><em>ANCIENT</em><br>ROOTS</h2>
+      </div>
+      <div class="sec-bignum" aria-hidden="true">I</div>
+    </div>
+    <div class="origin-grid">
+      <div class="origin-text reveal">
+        <p class="dropcap">The guitar is not an invention. It is an evolution — a slow crystallisation of human longing, translated into carved wood and tensioned wire over four thousand years. Its ancestors spoke in ancient tongues: the <strong>tanbur</strong> of Mesopotamia, the <strong>oud</strong> of the Arab world, the <strong>vihuela</strong> of Renaissance Spain.</p>
+        <p>By the time the instrument arrived in early modern Europe, it had already absorbed the tonal mathematics of Pythagoras, the ornamentation philosophies of Moorish Andalusia, and the harmonic sensibility of the Italian luthier tradition. Each civilisation that touched it left its fingerprints in the wood.</p>
+        <div class="pull-quote">
+          "The guitar is the easiest instrument to play and the hardest to play well."
+          <cite>— Andrés Segovia, 1954</cite>
+        </div>
+        <p>The six-string form we recognise today was standardised in the late eighteenth century, largely through the work of Spanish luthier <strong>Antonio de Torres Jurado</strong>, whose fan-bracing system gave the classical guitar its voice. That voice — warm, resonant, intimate — would go on to define an instrument capable of whispering a nocturne and detonating a stadium.</p>
+      </div>
+      <div class="origin-aside">
+        <div class="fact-card reveal" style="transition-delay:.1s">
+          <div class="fact-year">~1400 BC</div>
+          <div class="fact-title">Hittite Stone Carvings</div>
+          <div class="fact-body">The earliest known image of a guitar-like instrument appears on a Hittite stone relief in Alaca Höyük, Turkey — a long-necked lute played at the waist, not unlike a modern guitar in posture.</div>
+        </div>
+        <div class="fact-card reveal" style="transition-delay:.2s">
+          <div class="fact-year">1265</div>
+          <div class="fact-title">Guitarra Latina & Morisca</div>
+          <div class="fact-body">Medieval Spain distinguishes two guitar forms in manuscript records: the <em>guitarra latina</em> (curved sides) and <em>guitarra morisca</em> (rounded back), reflecting the collision of Christian and Moorish musical cultures on the Iberian peninsula.</div>
+        </div>
+        <div class="fact-card reveal" style="transition-delay:.3s">
+          <div class="fact-year">1779</div>
+          <div class="fact-title">Six Strings Standardised</div>
+          <div class="fact-body">Italian luthier Gaetano Vinaccia is credited with one of the earliest surviving six-string guitars, marking the transition from the five-course baroque guitar to the modern instrument's tuning: E–A–D–G–B–E.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mag-rule"></div>
+
+  <!-- ═══ TIMELINE ═══ -->
+  <section id="timeline" class="section-wrap">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Chapter Two</div>
+        <h2 class="sec-h2">FOUR<br><em>CENTURIES</em><br>OF SOUND</h2>
+      </div>
+      <div class="sec-bignum" aria-hidden="true">II</div>
+    </div>
+    <div class="timeline-track">
+      <div class="tl-spine"></div>
+      <div class="tl-item" style="transition-delay:0s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">~1850s · Classical Era</div>
+          <div class="tl-h3">Torres Redefines the Blueprint</div>
+          <div class="tl-body">Antonio de Torres Jurado, working in Almería and Sevilla, expands the body size, refines fan bracing, and establishes the 650mm scale length. His instruments set the standard that all classical guitar makers would follow for the next 170 years. The guitar gains legitimacy as a concert instrument.</div>
+          <div class="tl-tags"><span class="tl-tag">Classical</span><span class="tl-tag">Torres</span><span class="tl-tag">Spain</span></div>
+        </div>
+      </div>
+      <div class="tl-item" style="transition-delay:.1s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">1833 · C.F. Martin &amp; Co.</div>
+          <div class="tl-h3">The American Steel-String Revolution</div>
+          <div class="tl-body">Christian Friedrich Martin Sr. emigrates from Saxony to New York, eventually settling in Nazareth, Pennsylvania. His X-bracing innovation — a structural cross of braces beneath the soundboard — allows the guitar to handle the greater tension of steel strings without collapsing. The sound becomes brighter, louder, more assertive. Country, folk, and blues find their voice.</div>
+          <div class="tl-tags"><span class="tl-tag">Steel String</span><span class="tl-tag">Martin</span><span class="tl-tag">X-Bracing</span></div>
+        </div>
+      </div>
+      <div class="tl-item" style="transition-delay:.2s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">1936 · First Electric</div>
+          <div class="tl-h3">Gibson ES-150: The Archtop Goes Electric</div>
+          <div class="tl-body">Gibson releases the ES-150, the first commercially successful electric guitar. Jazz guitarist Charlie Christian plays it on Benny Goodman recordings, demonstrating that amplification isn't just louder — it's an entirely different sonic language. The pickup transforms the guitar from acoustic resonator to electromagnetic transducer. Physics has entered the room.</div>
+          <div class="tl-tags"><span class="tl-tag">Electric</span><span class="tl-tag">Gibson</span><span class="tl-tag">Jazz</span></div>
+        </div>
+      </div>
+      <div class="tl-item" style="transition-delay:.3s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">1950 · Fender Telecaster</div>
+          <div class="tl-h3">Leo Fender Invents the Solid Body</div>
+          <div class="tl-body">Leo Fender, a radio repairman with no formal musical training, releases the Broadcaster (later Telecaster) — a bolt-neck, solid-body electric guitar that could be mass-produced, easily repaired, and brutally loud. The archtop establishment calls it a plank. Blues and country players call it salvation. Rock and roll would be built on this plank.</div>
+          <div class="tl-tags"><span class="tl-tag">Solid Body</span><span class="tl-tag">Fender</span><span class="tl-tag">Telecaster</span></div>
+        </div>
+      </div>
+      <div class="tl-item" style="transition-delay:.4s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">1954 · Fender Stratocaster</div>
+          <div class="tl-h3">Three Pickups and a Tremolo Arm</div>
+          <div class="tl-body">The Stratocaster arrives with a contoured body, three single-coil pickups, and a spring-loaded tremolo system. Its ergonomics are revolutionary — it fits the human body. Its tonal range is unprecedented. Buddy Holly, Jimi Hendrix, Eric Clapton, and David Gilmour will each find something entirely different in its circuits.</div>
+          <div class="tl-tags"><span class="tl-tag">Stratocaster</span><span class="tl-tag">Fender</span><span class="tl-tag">Three Pickups</span></div>
+        </div>
+      </div>
+      <div class="tl-item" style="transition-delay:.5s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">1958 · Gibson Les Paul Standard</div>
+          <div class="tl-h3">The Sunburst &amp; the Humbucker</div>
+          <div class="tl-body">Gibson's mahogany-and-maple Les Paul Standard debuts in Heritage Cherry Sunburst finish with Seth Lover's hum-cancelling PAF humbuckers. Its sustain is enormous, its midrange thick and warm. Originally a commercial failure, it will be rediscovered in the late 1960s by Clapton, Page, and Bloomfield, becoming the defining instrument of blues-rock and hard rock.</div>
+          <div class="tl-tags"><span class="tl-tag">Les Paul</span><span class="tl-tag">Gibson</span><span class="tl-tag">Humbucker</span></div>
+        </div>
+      </div>
+      <div class="tl-item" style="transition-delay:.6s">
+        <div class="tl-node"><div class="tl-dot"></div></div>
+        <div>
+          <div class="tl-era">1980s–Present</div>
+          <div class="tl-h3">Shred, Grunge &amp; the Digital Renaissance</div>
+          <div class="tl-body">The superstrat era redefines technique through Eddie Van Halen's two-handed tapping. Kurt Cobain dismantles virtuosity with three chords and a Mustang. The 2000s bring modelling amplifiers, digital signal chains, and a renewed appreciation for vintage tonewood. Today the guitar exists in every form simultaneously — acoustic, electric, hybrid, silent, MIDI-equipped — still the world's most played instrument.</div>
+          <div class="tl-tags"><span class="tl-tag">Modern Era</span><span class="tl-tag">Digital</span><span class="tl-tag">Global</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mag-rule"></div>
+
+  <!-- ═══ BRANDS ═══ -->
+  <section id="brands" class="section-wrap">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Chapter Three</div>
+        <h2 class="sec-h2">THE<br><em>GREAT</em><br>MAKERS</h2>
+      </div>
+      <div class="sec-bignum" aria-hidden="true">III</div>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card reveal">
+        <div class="bc-num">01</div>
+        <div class="bc-founded">Est. 1833 · Nazareth, Pennsylvania</div>
+        <div class="bc-logo">C.F. Martin &amp; Co.</div>
+        <div class="bc-origin">The Acoustic Standard</div>
+        <div class="bc-body">Christian Frederick Martin Sr. arrived in New York from Markneukirchen, Germany, carrying a tradition of luthiery and a determination to build differently. His company pioneered X-bracing, the Dreadnought body shape (1916), and scalloped bracing — innovations that define the steel-string acoustic universe. Generations of folk, bluegrass, and country musicians built careers on Martin's spruce-and-rosewood canvases. The D-28 remains one of the most influential instruments ever built.</div>
+        <div class="bc-models"><span class="bc-model">D-28</span><span class="bc-model">000-28</span><span class="bc-model">OM-28</span><span class="bc-model">D-45</span><span class="bc-model">000-18</span></div>
+        <div class="bc-line"></div>
+      </div>
+      <div class="brand-card reveal" style="transition-delay:.1s">
+        <div class="bc-num">02</div>
+        <div class="bc-founded">Est. 1902 · Kalamazoo, Michigan</div>
+        <div class="bc-logo">Gibson</div>
+        <div class="bc-origin">Archtop & Electric Royalty</div>
+        <div class="bc-body">Orville Gibson built mandolins and archtop guitars using violin-carving principles, reasoning that carved tops vibrate more freely than flat ones. After his company's incorporation and decades of development under Ted McCarty, Gibson became the premier name in electric guitars. The Les Paul, ES-335, SG, Flying V, and Explorer represent a mid-century design explosion unmatched in any other instrument category.</div>
+        <div class="bc-models"><span class="bc-model">Les Paul</span><span class="bc-model">SG</span><span class="bc-model">ES-335</span><span class="bc-model">Flying V</span><span class="bc-model">J-45</span></div>
+        <div class="bc-line"></div>
+      </div>
+      <div class="brand-card reveal" style="transition-delay:.2s">
+        <div class="bc-num">03</div>
+        <div class="bc-founded">Est. 1946 · Fullerton, California</div>
+        <div class="bc-logo">Fender</div>
+        <div class="bc-origin">The Electric Revolution</div>
+        <div class="bc-body">Leo Fender was a pragmatist. He built guitars that could be repaired, that could be manufactured, that could survive the rigours of touring. He had no formal training and played no guitar. The Telecaster, Stratocaster, Jazzmaster, and Jaguar emerged not from artistic tradition but from radio electronics and manufacturing logic — and they changed everything. Fender also built the Precision Bass, which rewired the rhythm section of all popular music.</div>
+        <div class="bc-models"><span class="bc-model">Stratocaster</span><span class="bc-model">Telecaster</span><span class="bc-model">Jazzmaster</span><span class="bc-model">Jaguar</span><span class="bc-model">Mustang</span></div>
+        <div class="bc-line"></div>
+      </div>
+      <div class="brand-card reveal" style="transition-delay:.3s">
+        <div class="bc-num">04</div>
+        <div class="bc-founded">Est. 1833 · Paracho, Michoacán → Granada, Spain</div>
+        <div class="bc-logo">Ramirez</div>
+        <div class="bc-origin">Classical Guitar Nobility</div>
+        <div class="bc-body">The José Ramírez workshop in Madrid has been building classical guitars since 1882 — six generations of the same family pursuing tonal perfection in cedar, spruce, and Brazilian rosewood. Andrés Segovia performed on Ramírez guitars for most of his career. Julian Bream played them. Their instruments appear on the recordings that defined the classical guitar repertoire of the twentieth century.</div>
+        <div class="bc-models"><span class="bc-model">Ramírez 1A</span><span class="bc-model">Estudio</span><span class="bc-model">Clase Extra</span></div>
+        <div class="bc-line"></div>
+      </div>
+      <div class="brand-card reveal" style="transition-delay:.4s">
+        <div class="bc-num">05</div>
+        <div class="bc-founded">Est. 1974 · Santa Cruz, California</div>
+        <div class="bc-logo">PRS Guitars</div>
+        <div class="bc-origin">The Modern Luthier</div>
+        <div class="bc-body">Paul Reed Smith began building guitars in his garage while at college, selling his way to meetings by offering handmade instruments to touring musicians. His company bridges the tonal gap between Gibson and Fender with immaculate craftsmanship, figured maple tops, and proprietary switching systems. The PRS Custom 24 stands as perhaps the finest mass-market electric guitar ever manufactured.</div>
+        <div class="bc-models"><span class="bc-model">Custom 24</span><span class="bc-model">McCarty</span><span class="bc-model">Silver Sky</span><span class="bc-model">SE</span></div>
+        <div class="bc-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mag-rule"></div>
+
+  <!-- ═══ ANATOMY ═══ -->
+  <section id="anatomy" class="section-wrap">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Chapter Four</div>
+        <h2 class="sec-h2">INSIDE<br><em>THE</em><br>INSTRUMENT</h2>
+      </div>
+      <div class="sec-bignum" aria-hidden="true">IV</div>
+    </div>
+    <div class="anatomy-inner">
+      <div class="anatomy-diagram reveal">
+        <div class="anatomy-svg-wrap">
+          <!-- Simplified anatomy diagram SVG -->
+          <svg viewBox="0 0 300 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="150" cy="520" rx="100" ry="90" fill="rgba(139,79,18,.18)" stroke="rgba(201,123,42,.4)" stroke-width="1.5"/>
+            <ellipse cx="150" cy="455" rx="74" ry="68" fill="rgba(139,79,18,.18)" stroke="rgba(201,123,42,.4)" stroke-width="1.5"/>
+            <rect x="131" y="427" width="38" height="96" fill="rgba(100,50,15,.2)" stroke="rgba(201,123,42,.3)" stroke-width="1"/>
+            <circle cx="150" cy="492" r="32" fill="rgba(20,12,4,.8)" stroke="rgba(201,123,42,.5)" stroke-width="1.5"/>
+            <circle cx="150" cy="492" r="26" fill="none" stroke="rgba(201,123,42,.2)" stroke-width="1" stroke-dasharray="3 2"/>
+            <rect x="139" y="190" width="22" height="240" fill="rgba(80,40,12,.3)" stroke="rgba(201,123,42,.3)" stroke-width="1"/>
+            <path d="M133 135 L133 192 L167 192 L167 135 Q167 104 150 90 Q133 104 133 135Z" fill="rgba(60,30,8,.4)" stroke="rgba(201,123,42,.4)" stroke-width="1.5"/>
+            <!-- Fret markers -->
+            <line x1="139" y1="228" x2="161" y2="228" stroke="rgba(232,168,50,.6)" stroke-width="1.5"/>
+            <line x1="139" y1="270" x2="161" y2="270" stroke="rgba(232,168,50,.5)" stroke-width="1.2"/>
+            <line x1="139" y1="308" x2="161" y2="308" stroke="rgba(232,168,50,.4)" stroke-width="1"/>
+            <line x1="139" y1="342" x2="161" y2="342" stroke="rgba(232,168,50,.35)" stroke-width="1"/>
+            <line x1="139" y1="372" x2="161" y2="372" stroke="rgba(232,168,50,.3)" stroke-width="1"/>
+            <!-- Strings -->
+            <line x1="144" y1="190" x2="144" y2="558" stroke="rgba(232,200,120,.2)" stroke-width=".7"/>
+            <line x1="148" y1="190" x2="148" y2="562" stroke="rgba(232,200,120,.25)" stroke-width=".7"/>
+            <line x1="150" y1="190" x2="150" y2="564" stroke="rgba(232,200,120,.3)" stroke-width=".8"/>
+            <line x1="152" y1="190" x2="152" y2="564" stroke="rgba(232,200,120,.25)" stroke-width=".8"/>
+            <line x1="156" y1="190" x2="156" y2="562" stroke="rgba(232,200,120,.2)" stroke-width=".9"/>
+            <line x1="160" y1="190" x2="160" y2="560" stroke="rgba(232,200,120,.18)" stroke-width="1"/>
+            <rect x="134" y="546" width="32" height="5" rx="1.5" fill="rgba(201,123,42,.4)" stroke="rgba(201,123,42,.5)" stroke-width="1"/>
+            <!-- Annotation dots -->
+            <circle cx="150" cy="112" r="5" fill="rgba(201,123,42,.8)"/>
+            <circle cx="100" cy="420" r="5" fill="rgba(201,123,42,.8)"/>
+            <circle cx="150" cy="492" r="5" fill="rgba(201,123,42,.8)"/>
+            <circle cx="200" cy="360" r="5" fill="rgba(201,123,42,.8)"/>
+            <circle cx="170" cy="228" r="5" fill="rgba(201,123,42,.8)"/>
+            <circle cx="150" cy="546" r="5" fill="rgba(201,123,42,.8)"/>
+            <!-- Annotation lines -->
+            <line x1="150" y1="112" x2="80"  y2="100" stroke="rgba(201,123,42,.4)" stroke-width=".8"/>
+            <line x1="100" y1="420" x2="50"  y2="430" stroke="rgba(201,123,42,.4)" stroke-width=".8"/>
+            <line x1="150" y1="492" x2="75"  y2="492" stroke="rgba(201,123,42,.4)" stroke-width=".8"/>
+            <line x1="200" y1="360" x2="240" y2="340" stroke="rgba(201,123,42,.4)" stroke-width=".8"/>
+            <line x1="170" y1="228" x2="220" y2="200" stroke="rgba(201,123,42,.4)" stroke-width=".8"/>
+            <line x1="150" y1="546" x2="220" y2="560" stroke="rgba(201,123,42,.4)" stroke-width=".8"/>
+          </svg>
+          <!-- Floating labels -->
+          <div style="position:absolute;top:4%;left:2%;font-family:'Bebas Neue';font-size:.65rem;letter-spacing:.15em;color:var(--amber);opacity:.8">Headstock</div>
+          <div style="position:absolute;top:35%;left:0%;font-family:'Bebas Neue';font-size:.65rem;letter-spacing:.15em;color:var(--amber);opacity:.8">Waist</div>
+          <div style="position:absolute;top:70%;left:2%;font-family:'Bebas Neue';font-size:.65rem;letter-spacing:.15em;color:var(--amber);opacity:.8">Sound Hole</div>
+          <div style="position:absolute;top:50%;right:0%;font-family:'Bebas Neue';font-size:.65rem;letter-spacing:.15em;color:var(--amber);opacity:.8">Neck</div>
+          <div style="position:absolute;top:28%;right:0%;font-family:'Bebas Neue';font-size:.65rem;letter-spacing:.15em;color:var(--amber);opacity:.8">Frets</div>
+          <div style="position:absolute;top:80%;right:0%;font-family:'Bebas Neue';font-size:.65rem;letter-spacing:.15em;color:var(--amber);opacity:.8">Bridge</div>
+        </div>
+      </div>
+      <div class="anatomy-list reveal" style="transition-delay:.15s">
+        <div class="anat-part">
+          <div class="anat-part-name">Soundboard (Top)</div>
+          <div class="anat-part-desc">The most acoustically critical component. Typically Sitka spruce or Western red cedar — woods with exceptional stiffness-to-weight ratios. Vibrations from the bridge travel through the top into the air cavity, producing the characteristic acoustic voice. Thickness is hand-graduated to within 0.1mm.</div>
+        </div>
+        <div class="anat-part">
+          <div class="anat-part-name">Bracing Pattern</div>
+          <div class="anat-part-desc">Internal struts, typically Sitka spruce, glued to the underside of the soundboard. Classical guitars use fan bracing (Torres' innovation); steel-string guitars use X-bracing (Martin's innovation). Scalloped braces reduce mass while maintaining rigidity. The bracing pattern is the primary determinant of an acoustic guitar's tonal character.</div>
+        </div>
+        <div class="anat-part">
+          <div class="anat-part-name">Neck &amp; Truss Rod</div>
+          <div class="anat-part-desc">The playing surface, classically made of mahogany or maple. A steel truss rod (introduced by Gibson in 1921) runs through the neck, allowing adjustment of the relief — the subtle forward bow required for optimal string clearance at different positions. The neck-to-body joint angle is critical to action and intonation.</div>
+        </div>
+        <div class="anat-part">
+          <div class="anat-part-name">Fretboard &amp; Frets</div>
+          <div class="anat-part-desc">Rosewood, ebony, or maple. Frets are nickel-silver (or stainless steel) bars pressed into the fretboard at mathematically precise intervals defined by the 12th-root-of-two. The vibrating length is halved at the 12th fret, producing an octave. Equal temperament is engineered directly into the fretboard's geometry.</div>
+        </div>
+        <div class="anat-part">
+          <div class="anat-part-name">Pickups (Electric)</div>
+          <div class="anat-part-desc">Electromagnetic transducers: a coil of wire wrapped around magnets. When a steel string vibrates above the pickup, it disturbs the magnetic field, inducing a small alternating current proportional to the string's velocity. Single-coil pickups (Fender) are bright and defined; humbuckers (Gibson/Seth Lover) cancel 60-cycle hum while producing a warmer, thicker tone.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mag-rule"></div>
+
+  <!-- ═══ LEGENDS ═══ -->
+  <section id="legends" class="section-wrap">
+    <div class="sec-header reveal">
+      <div>
+        <div class="sec-eyebrow">Chapter Five</div>
+        <h2 class="sec-h2">THE<br><em>HANDS</em><br>THAT PLAYED</h2>
+      </div>
+      <div class="sec-bignum" aria-hidden="true">V</div>
+    </div>
+    <div class="legends-flex">
+      <div class="legend-row">
+        <div class="lr-num">01</div>
+        <div class="lr-main">
+          <div class="lr-name">Robert Johnson</div>
+          <div class="lr-nickname">"King of the Delta Blues"</div>
+          <div class="lr-bio">In 1936 and 1937, Johnson recorded 29 songs in hotel rooms in San Antonio and Dallas. He was 26 years old. Those recordings — made on a portable disk cutter, released on 78rpm shellac — contain every musical idea that would become rock and roll. His technique on guitar was described by contemporaries as impossible. His cross-road mythology became the founding myth of electric American music.</div>
+        </div>
+        <div class="lr-aside">
+          <div class="lr-guitar-label">Primary Instrument</div>
+          <div class="lr-guitar-name">Gibson L-1 Archtop</div>
+          <div class="lr-years">1911 – 1938</div>
+        </div>
+      </div>
+      <div class="legend-row">
+        <div class="lr-num">02</div>
+        <div class="lr-main">
+          <div class="lr-name">Andrés Segovia</div>
+          <div class="lr-nickname">"Father of the Classical Guitar"</div>
+          <div class="lr-bio">Segovia almost single-handedly elevated the guitar to the status of a concert instrument. He transcribed Bach, persuaded contemporary composers to write for the guitar, and developed a systematic fingering and right-hand technique that remains the foundation of classical pedagogy. When he began performing in the early twentieth century, guitar was considered a folk instrument. When he died in 1987, it had a full conservatoire tradition.</div>
+        </div>
+        <div class="lr-aside">
+          <div class="lr-guitar-label">Primary Instrument</div>
+          <div class="lr-guitar-name">Hauser I / Ramírez</div>
+          <div class="lr-years">1893 – 1987</div>
+        </div>
+      </div>
+      <div class="legend-row">
+        <div class="lr-num">03</div>
+        <div class="lr-main">
+          <div class="lr-name">Jimi Hendrix</div>
+          <div class="lr-nickname">"The Electric Church"</div>
+          <div class="lr-bio">Hendrix was a left-handed player who strung a right-handed Stratocaster upside down rather than restringing it, fundamentally altering the instrument's ergonomics in ways that affected his unique vibrato and chord voicings. His control of feedback, octave dividers, wah-wah, and fuzz was not decorative — it was compositional. He treated electricity as a musical material. At Woodstock, he performed the Star-Spangled Banner as an abstract sonic document of a nation in conflict.</div>
+        </div>
+        <div class="lr-aside">
+          <div class="lr-guitar-label">Primary Instrument</div>
+          <div class="lr-guitar-name">1968 Fender Stratocaster</div>
+          <div class="lr-years">1942 – 1970</div>
+        </div>
+      </div>
+      <div class="legend-row">
+        <div class="lr-num">04</div>
+        <div class="lr-main">
+          <div class="lr-name">Paco de Lucía</div>
+          <div class="lr-nickname">"The Last Giant of Flamenco"</div>
+          <div class="lr-bio">De Lucía expanded flamenco guitar beyond its traditional boundaries, incorporating jazz harmony, bossa nova rhythms, and Moorish modal scales into a music that had been largely unchanged for generations. His right-hand technique — particularly his rasgueados and picado speed — was considered superhuman. His 1976 album "Almoraima" and collaborations with John McLaughlin and Al Di Meola redefined what acoustic guitar could accomplish at speed and emotional depth.</div>
+        </div>
+        <div class="lr-aside">
+          <div class="lr-guitar-label">Primary Instrument</div>
+          <div class="lr-guitar-name">Manuel Reyes Flamenco</div>
+          <div class="lr-years">1947 – 2014</div>
+        </div>
+      </div>
+      <div class="legend-row">
+        <div class="lr-num">05</div>
+        <div class="lr-main">
+          <div class="lr-name">Kurt Cobain</div>
+          <div class="lr-nickname">"Voice of a Generation"</div>
+          <div class="lr-bio">Cobain's significance lies not in technical virtuosity but in deliberate rejection of it. He chose cheap, unloved guitars — Mustangs, Jaguars, half-broken acoustics — and made them speak more truthfully than expensive instruments in the hands of more accomplished players. His chord voicings were wrong-on-purpose. His dynamic control — the whisper-to-scream architecture of Nirvana's songs — became the default grammar of rock for the next decade. He restored emotional honesty to overproduced pop.</div>
+        </div>
+        <div class="lr-aside">
+          <div class="lr-guitar-label">Iconic Instrument</div>
+          <div class="lr-guitar-name">1969 Fender Mustang</div>
+          <div class="lr-years">1967 – 1994</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section id="cta">
+    <div class="cta-grid" aria-hidden="true"></div>
+    <div class="cta-kicker">// End of Volume I</div>
+    <h2 class="cta-h2 reveal">PICK<br>IT <em>UP</em></h2>
+    <p class="cta-p reveal" style="transition-delay:.1s">Four thousand years of human longing, compressed into six strings and a hollow box. The only question left is which one speaks your language.</p>
+    <div class="cta-btns reveal" style="transition-delay:.2s">
+      <a href="https://github.com" class="btn-fill" target="_blank">View on GitHub ↗</a>
+      <a href="#hero" class="btn-line">↑ Back to Top</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="foot-brand">STRING THEORY · Vol. I</span>
+    <nav class="foot-links">
+      <a href="#origin">Origins</a>
+      <a href="#timeline">History</a>
+      <a href="#brands">Makers</a>
+      <a href="#legends">Legends</a>
+      <a href="https://github.com" target="_blank">GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
